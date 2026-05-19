@@ -1,0 +1,62 @@
+[
+  {
+    "ministry_id": "MIN_AGRI",
+    "name": "Agriculture — PM-Kisan",
+    "scope": "central",
+    "target_url": "https://pmkisan.gov.in/",
+    "css_selector": "div.news_scroll",
+    "keyword_triggers": ["installment", "ekyc", "e-kyc", "deadline", "last date", "payment"],
+    "scheme_ids": ["pm-kisan-samman-nidhi"],
+    "scheme_aliases": ["PM-Kisan", "PM Kisan Samman Nidhi", "Pradhan Mantri Kisan"],
+    "enabled": true,
+    "notes": "Main page has a scrolling news ticker. Installment and eKYC deadlines appear here."
+  },
+  {
+    "ministry_id": "MIN_SJ",
+    "name": "Social Justice — NSP Scholarships",
+    "scope": "central",
+    "target_url": "https://scholarships.gov.in/",
+    "css_selector": "div#public-notice",
+    "keyword_triggers": ["open", "last date", "extended", "applications invited", "apply now", "scholarship", "fresh", "renewal"],
+    "scheme_ids": ["nsp-pre-matric-obc", "nsp-post-matric-obc", "nsp-top-class-sc", "nsp-merit-cum-means"],
+    "scheme_aliases": ["NSP", "National Scholarship Portal", "Post Matric Scholarship", "Pre Matric Scholarship"],
+    "enabled": true,
+    "notes": "Public notice div contains application open/close announcements for all NSP scholarship cycles."
+  },
+  {
+    "ministry_id": "MIN_RD",
+    "name": "Rural Development — MNREGA",
+    "scope": "central",
+    "target_url": "https://nregaplus.nic.in/netnrega/circular_new.aspx",
+    "css_selector": "table.tab_Hd tr",
+    "keyword_triggers": ["circular", "wage", "audit", "job card", "nrega", "mnrega", "employment"],
+    "scheme_ids": ["mnrega-job-card", "mnrega-wage-payment"],
+    "scheme_aliases": ["MNREGA", "MGNREGS", "MGNREGA", "National Rural Employment Guarantee"],
+    "enabled": true,
+    "notes": "Circular table has date, subject, and download link per row. Each row is a tr inside tab_Hd table."
+  },
+  {
+    "ministry_id": "MIN_WCD",
+    "name": "Women & Child Development — PMMVY",
+    "scope": "central",
+    "target_url": "https://pmmvy.wcd.gov.in",
+    "css_selector": "div.notification-area, div.alert-box, marquee, div.news",
+    "keyword_triggers": ["apply", "update", "last date", "maternity", "pmmvy", "benefit", "registration"],
+    "scheme_ids": ["pmmvy-maternity-benefit"],
+    "scheme_aliases": ["PMMVY", "Pradhan Mantri Matru Vandana Yojana", "Maternity Benefit"],
+    "enabled": true,
+    "notes": "WCD portal structure changes frequently. Multiple selectors provided as fallback."
+  },
+  {
+    "ministry_id": "MIN_HEALTH",
+    "name": "Health — PM-JAY (Ayushman Bharat)",
+    "scope": "central",
+    "target_url": "https://pmjay.gov.in/",
+    "css_selector": "div.ticker-content, div.scroll-text, ul.news-list li",
+    "keyword_triggers": ["hospital", "empanelled", "card drive", "beneficiary", "pmjay", "ayushman"],
+    "scheme_ids": ["pmjay-ayushman-bharat"],
+    "scheme_aliases": ["PM-JAY", "Ayushman Bharat", "PMJAY", "AB-PMJAY"],
+    "enabled": false,
+    "notes": "pmjay.gov.in blocks automated HTTP requests (Cloudflare protection). Kept disabled until Playwright-based browser fetcher is implemented. Add new targets for state government schemes below this block — no code changes needed."
+  }
+]

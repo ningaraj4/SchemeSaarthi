@@ -1,0 +1,284 @@
+{
+  "MIN_AGRI_PMKISAN": {
+    "last_checked_at": "2026-04-26T20:50:49+00:00",
+    "last_success_at": "2026-04-26T20:50:49+00:00",
+    "last_page_hash": "f9d9635440ca1cad79b5a9e13f9da9fe83770ee5d9269d503bc36c35c7e98312",
+    "last_notice_count": 2,
+    "last_error": null,
+    "seen_item_hashes": [
+      "a5eefb520c1c4ec9f13ac480d122c68b63a8842a31239b99d1c145b5fa285455",
+      "600d67edb71d09fff66d65b301c56d671e8a8cb79f9e0ac00b83f234e0640028"
+    ],
+    "emitted_notice_event_hashes": []
+  },
+  "MIN_SJ_NSP": {
+    "last_checked_at": "2026-04-26T20:50:50+00:00",
+    "last_success_at": "2026-04-26T20:50:50+00:00",
+    "last_page_hash": "093b1b65b1ff9508cbaa0fc2cda985d0099b95e92dd2774e60b4f94ef88d10c2",
+    "last_notice_count": 7,
+    "last_error": null,
+    "seen_item_hashes": [
+      "08c01c16ded47f878341db772f94a27e786e3eb5eb53b26ea56c67aa26d49053",
+      "181800ea24832709c83cf544c63b0bf1e27faf12715c62b185c89eeb7c20cd89",
+      "7028f96c25ba3d339a95dbab11d64b9bd4a772affdb17a303769317cc6a01f0c",
+      "11eaa68ab04661709dfe0a47a6f1f61ddab9ab3e0374a8f7008f7b7b609be3b2",
+      "63ce112158ffa229b0197942bfdf6bfb7aa73accc4c36eb6f1645b7d8b30edcc",
+      "bf1683517e14959d20ca1b9db21ab3ac60cff370b1b5f3083338fe363abaee75",
+      "b17daefd9a6cd883517197a918498ffbb4e0ba13c29ec79af9948c706b7db44f"
+    ],
+    "emitted_notice_event_hashes": []
+  },
+  "MIN_RURAL_MGNREGA": {
+    "last_checked_at": "2026-04-26T20:50:51+00:00",
+    "last_success_at": "2026-04-26T20:50:51+00:00",
+    "last_page_hash": "6c0947937fe444d8014326c61c72332052074187df4a36a4ecf1d2786aaf5562",
+    "last_notice_count": 105,
+    "last_error": null,
+    "seen_item_hashes": [
+      "6b6a7fd84ca35445328e15566ed01ed7d1833f6477186eca8decc843c18864a9",
+      "5fbbfe85da92fcb23cede6a34416a7546a458e576c6a5e773beaedd8bca980cb",
+      "43922994f729dd835ae462774fdd48471b7e45252d060fd744b31a89c8d994fb",
+      "d79e5a4168f0fbe811eff721efdb3eb71816a2630c7ec85675bc145210e0f2eb",
+      "3b883281de617bf1ba2205362f87c703a13bf20f0cc0ebb4064f8d011480f4cc",
+      "70bd33825872de4e646f19a0f93417df3f4dabdd004f59054dcf6f832e69e608",
+      "634607ff9f98a0ddb28e7c9d896020aae885865ed4587e14d912d2ef9ae481b2",
+      "bf3bc1b407639d2216de48ad7d5c0a31ed57bf29221ac4dce0e6b3f6c06ab051",
+      "0ecf6f79333fdbd6bc37fa9e8684d3ec318063ffcef91b6fe74cb532d026f3e0",
+      "cd52ccb1f2fe959a562fa92774620584fdc4fb7389cbe378364c00662c4ddcfb",
+      "af2d75ab7a077f442e2515f3e04a5a7ab917a306095c5b5f3f7dcdf2c35033e7",
+      "95c5a41ab6770c835ceb6dc0a7da1aa9643adc78f7d15a84a3e2ea9ddcb6dbf3",
+      "17e47b6600c89d5999bbde9a61eea371e482402a1f395be09cd5b999910c08d4",
+      "6575b556f21a540863dfc6a63eaaeb5b01950d4632b280620ab999fa7cecd777",
+      "6b084b75e266b820ffdcec0b144865880b6f5bb271a8bde3bbf038fddb1c9164",
+      "1c781dc7f9499d10144aad8c48c76059beab3468d173fae52cd0263d4d8ce5ad",
+      "2b7b4edc85d45cab5f60cbf43c6219bb21c516c7755cea2962971304a6b4f4a4",
+      "4a20803457fb02d6210b03e56b19738b80d3e89750cca4986474dd325ff55f51",
+      "3e6495f2fec6fc428fa10832aa151865241d3e17ceca6738fd3384ebaf286863",
+      "5ed9aad72fdaf88071b055515de3079b939b55447c8413036e22033a797c4021",
+      "abe8e6867fc00432371ba2d58baf0f94dabbabcdb27cb2719fa2007e1f8308f7",
+      "a784473ddbc3a5eee1b00da6e85ccad4d493573337a766763a65357844cc9f9e",
+      "71ce93f8abc377f4b7367d3106e278e750d85a92f637d4caedd2dd035da748ac",
+      "99af14ac867f1167c0aeba217db0447701062ec2d61cfbbab63f8f94b6e47d11",
+      "2dbfa344f27d2576dab1238dc7af634449de584e138ec21cfbd716ffa72b9a4d",
+      "70e4b27622bbea121a3208dd8d31917755e729d48ae7159d96c720ed1f9e41de",
+      "e9d4934f5c8f80c680a204d2d71f270fb91e600efc15e1116d048346a8e12c15",
+      "3af73aec1198616ddaac14529e82ba0a80fb1bbbd47b7490eb6ec14b1b2a18b6",
+      "49726fdac50a30f5d7e428e0d21a89ac8c2b18845c09b189d88cda7fa2fb7327",
+      "5e291da706b00a95040ed23cff3eb317cab671b8011f2b6089502e1c08398ca3",
+      "e8011657467ecc68ad5465a79f5b3aa4697408a7fbd2bc9ffdc84d40a14ceacf",
+      "91dcf6e28de3db0aec02b42ca7b569f891c6209d763f983c09bd90a3912a514e",
+      "cb6fa630abf1bc21ee242c2c8882071aeb0507429e6e2980849334bf8525d37f",
+      "8aab8cce8973582a12cb58cd73ed71c8c87b2e0d57bede94b6c3e89acc53f5e3",
+      "25d21567f6aaa077c58c8fa9b2252cfb5677a74356121b78516a8e496d28cecc",
+      "baa25e1f1c7e4b138caa919558177067ce5aff4f25fe11b6ea07198428ad5591",
+      "fd9c11da616a4f37e6375d055a1b95d1dbab7644c5587d57778f1f91f9c16004",
+      "2d499ef121e0340f83d7e9ac2fae5442f26a12f91e3c8bde14ee3b168009e3db",
+      "2a011f34f650c2b8ed397a5e830b1d1dde57099d4131c426ce0a777c71cd5afe",
+      "e954b2887ab2ed4cc21849ad37c4809ab9ddbb948d7a12aa809d374346f4cfa1",
+      "826bce1553cf10870b1c77c6bc423bcdf3da611b1a0b59669473be8a0766bd97",
+      "3d780d599ff4a8e801f159f8b39bf371e4cc77c9d211d4fd3882ef366d2989de",
+      "ba6588222a72fbc4e1923cbbf9f3ce0badb11dfea4dbadb969ef079765e2237d",
+      "b6f22adafa55cf9939c26b36bf09c3609992e4a55cbbac30498d496fdb1bd075",
+      "959a2507def5b37d12b665f5208f5333bc1c96af52d330e0d2a4041b20e804b8",
+      "db1ca712b25e07000140b51fef35e044b6f568f2c88103e283d8863f1268e89f",
+      "48ff2e92ab028bcda9169658f42012dc61676abb67465bb5d11935f5a251a889",
+      "1ea4daf03484bf54ba9bd758b4b3747aff0d50a7f0e246a5af11649b9312c525",
+      "dc19601761e6c7bc63bbdc605fccc869d63d0a03a93ef389681af9466b6b668d",
+      "86cc6887b7abe380fbbba4d3fa80dc6345165ea7130950a850b9dc8ff3165b6a",
+      "cb01132716fde9cbb76cbcf610009020cf76150ce90f784a92a42c00c5e9ef15",
+      "b79bbe93d14415acf324e55112b918a5a614ddde897620f0a674357a69784ac8",
+      "068024c512a40c15020dad8e3e26d6fb0dcec70a3906fb6651498b657986a0a3",
+      "1c39c7f7a69791c989c173263c06dab0c0e08d0384a1a16019f461163563ca1d",
+      "0d8264932ead83f0939d31c503ab8a9963f36626de05caedecb2fd7b75266394",
+      "2fefbf49e461e4d3535eb2d0b4a0496ab6dfc55dcfdda41b040357f0560ea8c0",
+      "58d414992d7253f9b11617b6facab63d9f49c88f59e75fd14ec68b7bf5b82610",
+      "9a0831656b0e36b435394dd57e08d9da04c5ab4c4c011089ac51a5d84180a8da",
+      "610abc9c0dddeebf3fa1ee7dbe25feaee61cdd176bbe1725bdb33103c945048b",
+      "fbcb47e97a2e9b06bfd3dd6062c90695b576ad71db8908a817ba55ccfb24444c",
+      "fb44b0e35b1b698f66674a0238b8cf7855e507d9227515d08de06c7094d3a1fc",
+      "f6e9552fda91c12ff6cffd8a83ab0b911c40180a501841722fd65b13fedd997e",
+      "add62b5109ccc135d1c1236d69fec9b465825237c4bbd08a820cf8ae3c0b36aa",
+      "59b8cbfe7d41d42c31415848f6c13c3a2e221d0409fe2f2af799bdcd7b39778a",
+      "d713120931519186e495276e50cfeab93c1d3aca7afa21aa0051c755ca1ab315",
+      "eefac4bb4c94fe4b32a690dc8fa0cbfdc473af761a7e1ae1d527f6b491542fdb",
+      "34bcafe9164a7f6f0c6ccdef6f49b51b58f592a221f55335ab765632dde8842f",
+      "d78d9b1a637f5ea07eeb4799f74fc2041d12da4c27155aac6f5341074c251c16",
+      "f700fe5f2a4bead638bd3dbde0080a78e9fdbb06bf9e482ed5fe7117d614fd15",
+      "2304d9da286c70f82392464946b951ec4ea9cc3373e52138b130224489e1cc41",
+      "9d5b837d23506193d979efbac14a2faeeda76917d7736af1a8fb6f39416d1803",
+      "d93600d78c5fa7ce82b54f95933c6bacea34f6c6c9a0b91791a6b7236202d4ec",
+      "683f1f2099955de35f0bfbb615bdd154b132635202030cf60beaed066d97f6e3",
+      "2c36c9274fa436d2ed85d5303f945069fcedd5df8079aa8da2d3b6269ea6a900",
+      "3c05a50ef580ca499299bd45552007a818ed07a1323519e2cdbf98fea7a38fc1",
+      "c0072e8808a6a02a10b76afb80e0ece90b7cd5409210da70ded5a0980c08c650",
+      "e919b4eadba9160bbd05b61477e5d53aac480f4c7d576a306d5669672b926ca0",
+      "c6a11cef529f39ba86f88f07a19f07daabce0da645b93ee3087abc0cc5697ba9",
+      "5cfca7e575aeb74b524da8a547c0041d3c6741362307a9ef4848b3238056392c",
+      "0b9debc63ecc24aa02b375a64ccfbfb3da5483b9c8dac20da1371fe9e3264869",
+      "b98e3864101c83a065932aba7c383261273769b6dbbbf5f16385b46215e134b6",
+      "678870f119a4db70686c5c5910be4bfa87131214a4b88af92ac9279a7e846b48",
+      "c8c73d443d976a58aa04f5f48da38b11a5a39c5b07c1ac5d583c7e8777ede3ac",
+      "d45bb781afc850ae832e5358ea27b6db514eb7cc929e3b9ef51dbd003525f16a",
+      "adfd353e6bcf1c28f67113168082c37b409a93e2c21ca2945a65251801155829",
+      "28a0e75208061008aceff1039e57d64a675ff0213695a5437092d6e3812bb242",
+      "cd481ec078ae9b43c895f4c09b7be52712f22f77c17f6d98fc6e6230e5e5d21b",
+      "c3308b5d654f50d55ec97477abb6c615e36802b330a2c35b021156e4cefc223b",
+      "68e460b98053fc446034b2905d83497ed2bd8fdabd5be7426a07539e568420f4",
+      "c2d57d8358b3897e7d15f25a49f513daa3875349458c548b7cc555138c9e0f2c",
+      "927f2e78c725d5cedfc06f621bb6af967a0f84bcab1722b93fb6fac8d75109f2",
+      "9d6e8f5a49f24e7f2098567fb02a16acda97f69585f479ad3b8cfe1912cde14d",
+      "38d906fa447bd961f3ebabfef11d844deffaec93a11b3f49058f52d2f503486d",
+      "b19df1002085a6b73354cfab9d7608de229aaadb6efa78b7faf5388783e8ec8e",
+      "2fd0734d804ecef8718fac3235b0d56464416e81d385c7e0c5d263dcc68286b9",
+      "d54850523cfb0b4be212686bf4a94dcdd506049e4ec23f24fb286ea10b034b9e",
+      "3da3e255504d596007f4cdfbd9002867e9814c894cf2d3f62eb2dec116f6ae6c",
+      "742e13c6638a4ca04b968755390f5595bd9e89612b736b96d04d87c215d34697",
+      "18c9e36b906ffa362bb0ba6a145e0c14640fd0e728b46c749587caca5b142add",
+      "fce328171adcaf1e06ce45a64ac41724dc929e6a1c902c918ea8332f76723cf2",
+      "f130aa971d54e6e2dc1335832fe6ef8295a07a88d95b2c514eed4dc48b02ac94",
+      "59659889ac8d7e0a05d6b59eebdeac1739e6b176b395aab5789de9a8b4e4274e",
+      "01eee71b35799dabe90038a392f0198b53634a6a3237f198729f880234e5d801",
+      "1042a650a5d6b1ce76f70970616b8ef19c653987e64e221c95b82e80f40edcec",
+      "ae501f2482a42a7c0f57d7637967e15b7b8fb2d79d80875ee43fc1e6970cfa53"
+    ],
+    "emitted_notice_event_hashes": []
+  },
+  "MIN_WCD_PMMVY": {
+    "last_checked_at": "2026-04-26T20:50:51+00:00",
+    "last_success_at": "2026-04-26T20:50:51+00:00",
+    "last_page_hash": "3f1f8b255547cf2cd7bec0d9fef2d5d1688c2fb9548e2b4f3d6fe4edde8490ce",
+    "last_notice_count": 3,
+    "last_error": null,
+    "seen_item_hashes": [
+      "046f1a203f22764ddef9c36c0f49530ebe6dac49e7c1c0ac84710e643146c9af",
+      "3aa83e8a32edbdaccc962169053822e3b776195ccbda337dba2bed5238003701",
+      "1073bbc72a9b109ca3cdfa3866c20a8543e84704de7f32c2454728eb41b6168a"
+    ],
+    "emitted_notice_event_hashes": []
+  },
+  "APP_NSP_OPEN_PORTALS": {
+    "last_snapshot_hash": "540c79377f29ddad896d5836b1581e5ad997e1085c0fa986fece8386899f0b32",
+    "last_checked_at": "2026-04-26T20:50:52+00:00",
+    "last_success_at": "2026-04-26T20:50:52+00:00",
+    "last_page_hash": "7572702f687d11c571e61aae9b4085487a95cdf993da80a6ac374e9a4804c5a4",
+    "last_open_application_count": 3,
+    "last_error": null,
+    "last_open_records": {
+      "7c4247f7a687efce8a61b8ff7f57e6aaa3f25f69df946f54b1fbcaf05ac2bdc3": {
+        "title": "Apply For One Time Registration (OTR)",
+        "summary": "Apply For One Time Registration (OTR)",
+        "application_url": "https://scholarships.gov.in/otrapplication/#/login-page",
+        "source_url": "https://scholarships.gov.in/otrapplication/#/login-page",
+        "fingerprint": "7c4247f7a687efce8a61b8ff7f57e6aaa3f25f69df946f54b1fbcaf05ac2bdc3",
+        "status": "open",
+        "record_kind": "application_portal",
+        "detected_dates": [],
+        "matched_keywords": [
+          "apply",
+          "otr"
+        ]
+      },
+      "ec955dbd5809dc45c4fbe8189a0d5ca87c82f95760df74502f3e908f277138fa": {
+        "title": "Apply For Scholarship",
+        "summary": "Apply For Scholarship",
+        "application_url": "https://scholarships.gov.in/ApplicationForm/",
+        "source_url": "https://scholarships.gov.in/ApplicationForm/",
+        "fingerprint": "ec955dbd5809dc45c4fbe8189a0d5ca87c82f95760df74502f3e908f277138fa",
+        "status": "open",
+        "record_kind": "application_portal",
+        "detected_dates": [],
+        "matched_keywords": [
+          "apply",
+          "scholarship"
+        ]
+      },
+      "368dd162c076e74c9ae0fb30ca006b9ed317e14a92b741aaf31906abe2138336": {
+        "title": "Schemes on NSP",
+        "summary": "Schemes on NSP",
+        "application_url": "https://scholarships.gov.in/All-Scholarships",
+        "source_url": "https://scholarships.gov.in/All-Scholarships",
+        "fingerprint": "368dd162c076e74c9ae0fb30ca006b9ed317e14a92b741aaf31906abe2138336",
+        "status": "open",
+        "record_kind": "application_portal",
+        "detected_dates": [],
+        "matched_keywords": [
+          "schemes on nsp"
+        ]
+      }
+    }
+  },
+  "APP_PMKISAN_OPEN_PORTALS": {
+    "last_snapshot_hash": "7d469810dd11dadc32081600964bed370a9091b8107a2d76672d842d58dd4399",
+    "last_checked_at": "2026-04-26T20:50:52+00:00",
+    "last_success_at": "2026-04-26T20:50:52+00:00",
+    "last_page_hash": "27b8c3d43ad40dfc0b5ccf28ae03e7660dd1bf4383241ef6968efd6d4d30bd67",
+    "last_open_application_count": 3,
+    "last_error": null,
+    "last_open_records": {
+      "057190cc4299542fcf8f9667b91a75a53d24cf3ae74d11c1ef42baeb08481b46": {
+        "title": "New Farmer Registration",
+        "summary": "New Farmer Registration",
+        "application_url": "https://pmkisan.gov.in/RegistrationFormupdated.aspx",
+        "source_url": "https://pmkisan.gov.in/RegistrationFormupdated.aspx",
+        "fingerprint": "057190cc4299542fcf8f9667b91a75a53d24cf3ae74d11c1ef42baeb08481b46",
+        "status": "open",
+        "record_kind": "application_portal",
+        "detected_dates": [],
+        "matched_keywords": [
+          "registration",
+          "new farmer"
+        ]
+      },
+      "f4919877841da0501aa72503f373dda6852b3be3d28769bbba81e7473d7f4b13": {
+        "title": "Edit / Update Self Registration",
+        "summary": "Edit / Update Self Registration",
+        "application_url": "https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnewUpdated.aspx",
+        "source_url": "https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnewUpdated.aspx",
+        "fingerprint": "f4919877841da0501aa72503f373dda6852b3be3d28769bbba81e7473d7f4b13",
+        "status": "open",
+        "record_kind": "application_portal",
+        "detected_dates": [],
+        "matched_keywords": [
+          "registration",
+          "self registration"
+        ]
+      },
+      "3e55e46a0322c8782e5353ebf0eb3256bdf6f2daa015c7504d55d60ed5405075": {
+        "title": "Status of Self Registered Farmer/ CSC Farmers",
+        "summary": "Status of Self Registered Farmer/ CSC Farmers",
+        "application_url": "https://pmkisan.gov.in/FarmerStatus.aspx",
+        "source_url": "https://pmkisan.gov.in/FarmerStatus.aspx",
+        "fingerprint": "3e55e46a0322c8782e5353ebf0eb3256bdf6f2daa015c7504d55d60ed5405075",
+        "status": "open",
+        "record_kind": "application_portal",
+        "detected_dates": [],
+        "matched_keywords": [
+          "register"
+        ]
+      }
+    }
+  },
+  "APP_PMMVY_OPEN_PORTALS": {
+    "last_snapshot_hash": "09ee67f4b41fd3857a06a7e8beda95693eb581a4a92991d3cfe37d68f05c4201",
+    "last_checked_at": "2026-04-26T20:50:52+00:00",
+    "last_success_at": "2026-04-26T20:50:52+00:00",
+    "last_page_hash": "3b75f89b8203e73301f89e2716dfcf150bebea7c2ecf32fc8aab27281f923688",
+    "last_open_application_count": 1,
+    "last_error": null,
+    "last_open_records": {
+      "fa6a381726e51abc20348cf659ccbba45a4df12744fc838f7fb6aa3d2dd4e6c8": {
+        "title": "Login",
+        "summary": "Login",
+        "application_url": "https://pmmvy.wcd.gov.in/Account/Login",
+        "source_url": "https://pmmvy.wcd.gov.in/Account/Login",
+        "fingerprint": "fa6a381726e51abc20348cf659ccbba45a4df12744fc838f7fb6aa3d2dd4e6c8",
+        "status": "open",
+        "record_kind": "application_portal",
+        "detected_dates": [],
+        "matched_keywords": [
+          "login"
+        ]
+      }
+    }
+  }
+}

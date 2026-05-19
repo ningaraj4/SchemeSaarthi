@@ -1,0 +1,124 @@
+{
+  "generated_at": "2026-04-26T20:50:53+00:00",
+  "targets": [
+    {
+      "target_id": "APP_NSP_OPEN_PORTALS",
+      "target_name": "NSP Open Portals",
+      "ministry": "Ministry of Social Justice and Empowerment",
+      "source_url": "https://scholarships.gov.in/",
+      "records": [
+        {
+          "title": "Apply For One Time Registration (OTR)",
+          "summary": "Apply For One Time Registration (OTR)",
+          "application_url": "https://scholarships.gov.in/otrapplication/#/login-page",
+          "source_url": "https://scholarships.gov.in/otrapplication/#/login-page",
+          "fingerprint": "7c4247f7a687efce8a61b8ff7f57e6aaa3f25f69df946f54b1fbcaf05ac2bdc3",
+          "status": "open",
+          "record_kind": "application_portal",
+          "detected_dates": [],
+          "matched_keywords": [
+            "apply",
+            "otr"
+          ]
+        },
+        {
+          "title": "Apply For Scholarship",
+          "summary": "Apply For Scholarship",
+          "application_url": "https://scholarships.gov.in/ApplicationForm/",
+          "source_url": "https://scholarships.gov.in/ApplicationForm/",
+          "fingerprint": "ec955dbd5809dc45c4fbe8189a0d5ca87c82f95760df74502f3e908f277138fa",
+          "status": "open",
+          "record_kind": "application_portal",
+          "detected_dates": [],
+          "matched_keywords": [
+            "apply",
+            "scholarship"
+          ]
+        },
+        {
+          "title": "Schemes on NSP",
+          "summary": "Schemes on NSP",
+          "application_url": "https://scholarships.gov.in/All-Scholarships",
+          "source_url": "https://scholarships.gov.in/All-Scholarships",
+          "fingerprint": "368dd162c076e74c9ae0fb30ca006b9ed317e14a92b741aaf31906abe2138336",
+          "status": "open",
+          "record_kind": "application_portal",
+          "detected_dates": [],
+          "matched_keywords": [
+            "schemes on nsp"
+          ]
+        }
+      ]
+    },
+    {
+      "target_id": "APP_PMKISAN_OPEN_PORTALS",
+      "target_name": "PM-Kisan Open Portals",
+      "ministry": "Ministry of Agriculture and Farmers Welfare",
+      "source_url": "https://pmkisan.gov.in/",
+      "records": [
+        {
+          "title": "New Farmer Registration",
+          "summary": "New Farmer Registration",
+          "application_url": "https://pmkisan.gov.in/RegistrationFormupdated.aspx",
+          "source_url": "https://pmkisan.gov.in/RegistrationFormupdated.aspx",
+          "fingerprint": "057190cc4299542fcf8f9667b91a75a53d24cf3ae74d11c1ef42baeb08481b46",
+          "status": "open",
+          "record_kind": "application_portal",
+          "detected_dates": [],
+          "matched_keywords": [
+            "registration",
+            "new farmer"
+          ]
+        },
+        {
+          "title": "Edit / Update Self Registration",
+          "summary": "Edit / Update Self Registration",
+          "application_url": "https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnewUpdated.aspx",
+          "source_url": "https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnewUpdated.aspx",
+          "fingerprint": "f4919877841da0501aa72503f373dda6852b3be3d28769bbba81e7473d7f4b13",
+          "status": "open",
+          "record_kind": "application_portal",
+          "detected_dates": [],
+          "matched_keywords": [
+            "registration",
+            "self registration"
+          ]
+        },
+        {
+          "title": "Status of Self Registered Farmer/ CSC Farmers",
+          "summary": "Status of Self Registered Farmer/ CSC Farmers",
+          "application_url": "https://pmkisan.gov.in/FarmerStatus.aspx",
+          "source_url": "https://pmkisan.gov.in/FarmerStatus.aspx",
+          "fingerprint": "3e55e46a0322c8782e5353ebf0eb3256bdf6f2daa015c7504d55d60ed5405075",
+          "status": "open",
+          "record_kind": "application_portal",
+          "detected_dates": [],
+          "matched_keywords": [
+            "register"
+          ]
+        }
+      ]
+    },
+    {
+      "target_id": "APP_PMMVY_OPEN_PORTALS",
+      "target_name": "PMMVY Open Portals",
+      "ministry": "Ministry of Women and Child Development",
+      "source_url": "https://pmmvy.wcd.gov.in/",
+      "records": [
+        {
+          "title": "Login",
+          "summary": "Login",
+          "application_url": "https://pmmvy.wcd.gov.in/Account/Login",
+          "source_url": "https://pmmvy.wcd.gov.in/Account/Login",
+          "fingerprint": "fa6a381726e51abc20348cf659ccbba45a4df12744fc838f7fb6aa3d2dd4e6c8",
+          "status": "open",
+          "record_kind": "application_portal",
+          "detected_dates": [],
+          "matched_keywords": [
+            "login"
+          ]
+        }
+      ]
+    }
+  ]
+}

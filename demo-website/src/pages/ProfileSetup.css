@@ -1,0 +1,13 @@
+.profile-page { max-width: 760px; }
+.profile-header { margin-bottom: 32px; }
+.profile-card { padding: 36px; }
+.step-title { font-size: 18px; font-weight: 700; margin-bottom: 24px; }
+.step-content { min-height: 320px; }
+.step-nav {
+  display: flex; align-items: center; justify-content: space-between;
+  margin-top: 36px; padding-top: 24px; border-top: 1px solid var(--border);
+}
+.dot { width: 6px; height: 6px; border-radius: 50%; background: var(--border); margin: 0 2px; transition: all 0.2s; }
+.dot-active { background: var(--blue); transform: scale(1.4); }
+.step-tip { border-color: rgba(234,179,8,0.2) !important; background: rgba(234,179,8,0.04) !important; }
+button:disabled { opacity: 0.4; cursor: not-allowed; }

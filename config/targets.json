@@ -1,0 +1,219 @@
+[
+  {
+    "id": "MIN_AGRI_PMKISAN",
+    "name": "PM-Kisan",
+    "ministry": "Ministry of Agriculture and Farmers Welfare",
+    "url": "https://pmkisan.gov.in/",
+    "fetch_mode": "static",
+    "container_selector": "#MainContent",
+    "item_selector": "p",
+    "link_selector": "a",
+    "keywords": [
+      "installment",
+      "ekyc",
+      "e-kyc",
+      "deadline",
+      "last date",
+      "verification"
+    ],
+    "remove_selectors": [
+      "script",
+      "style",
+      "nav",
+      "footer"
+    ],
+    "min_text_length": 24,
+    "is_active": true
+  },
+  {
+    "id": "MIN_SJ_NSP",
+    "name": "NSP Scholarships",
+    "ministry": "Ministry of Social Justice and Empowerment",
+    "url": "https://scholarships.gov.in/",
+    "fetch_mode": "static",
+    "container_selector": ".announcement-wrap",
+    "item_selector": "#table_scroll p",
+    "link_selector": "a",
+    "keywords": [
+      "last date",
+      "extended",
+      "application",
+      "notification",
+      "scholarship",
+      "portal is open",
+      "otr"
+    ],
+    "remove_selectors": [
+      "script",
+      "style",
+      "nav",
+      "footer"
+    ],
+    "min_text_length": 24,
+    "is_active": true
+  },
+  {
+    "id": "MIN_RURAL_MGNREGA",
+    "name": "MNREGA",
+    "ministry": "Ministry of Rural Development",
+    "url": "https://nregaplus.nic.in/netnrega/circular_new.aspx",
+    "fetch_mode": "static",
+    "container_selector": "table.table",
+    "item_selector": "tr",
+    "link_selector": "a",
+    "keywords": [
+      "circular",
+      "audit",
+      "wage",
+      "job card",
+      "revision",
+      "guidelines",
+      "notification"
+    ],
+    "remove_selectors": [
+      "script",
+      "style",
+      "nav",
+      "footer"
+    ],
+    "min_text_length": 24,
+    "is_active": true
+  },
+  {
+    "id": "MIN_WCD_PMMVY",
+    "name": "PMMVY",
+    "ministry": "Ministry of Women and Child Development",
+    "url": "https://pmmvy.wcd.gov.in/",
+    "fetch_mode": "static",
+    "container_selector": "body",
+    "item_selector": "section.whatsnew a, p.updated-date",
+    "link_selector": "a",
+    "keywords": [
+      "pmmvy",
+      "maternity",
+      "guideline",
+      "application",
+      "mission shakti",
+      "updated on",
+      "download"
+    ],
+    "remove_selectors": [
+      "script",
+      "style",
+      "nav",
+      "footer"
+    ],
+    "min_text_length": 12,
+    "is_active": true
+  },
+  {
+    "id": "MIN_HEALTH_PMJAY",
+    "name": "PM-JAY",
+    "ministry": "Ministry of Health and Family Welfare",
+    "url": "https://pmjay.gov.in/",
+    "fetch_mode": "browser",
+    "container_selector": "body",
+    "item_selector": "main, section, div, p, a",
+    "link_selector": "a",
+    "keywords": [
+      "pm-jay",
+      "ayushman",
+      "hospital",
+      "published date",
+      "card",
+      "camp"
+    ],
+    "remove_selectors": [
+      "script",
+      "style",
+      "nav",
+      "footer"
+    ],
+    "min_text_length": 24,
+    "wait_for_selector": "body",
+    "is_active": false
+  },
+  {
+    "id": "APP_NSP_OPEN_PORTALS",
+    "name": "NSP Open Portals",
+    "ministry": "Ministry of Social Justice and Empowerment",
+    "url": "https://scholarships.gov.in/",
+    "delivery_mode": "open_application",
+    "fetch_mode": "static",
+    "container_selector": "body",
+    "item_selector": "a[href*='otrapplication'], a[href*='ApplicationForm/'], a[href*='All-Scholarships']",
+    "link_selector": "a",
+    "application_url_selector": "a",
+    "keywords": [
+      "apply",
+      "scholarship",
+      "otr",
+      "schemes on nsp"
+    ],
+    "always_open": true,
+    "record_kind": "application_portal",
+    "remove_selectors": [
+      "script",
+      "style",
+      "nav",
+      "footer"
+    ],
+    "min_text_length": 4,
+    "is_active": true
+  },
+  {
+    "id": "APP_PMKISAN_OPEN_PORTALS",
+    "name": "PM-Kisan Open Portals",
+    "ministry": "Ministry of Agriculture and Farmers Welfare",
+    "url": "https://pmkisan.gov.in/",
+    "delivery_mode": "open_application",
+    "fetch_mode": "static",
+    "container_selector": ".farmercorner",
+    "item_selector": "li",
+    "link_selector": "a",
+    "title_selector": "span.headingsubtext",
+    "application_url_selector": "a",
+    "keywords": [
+      "registration",
+      "register",
+      "self registration",
+      "new farmer"
+    ],
+    "always_open": true,
+    "record_kind": "application_portal",
+    "remove_selectors": [
+      "script",
+      "style",
+      "nav",
+      "footer"
+    ],
+    "min_text_length": 8,
+    "is_active": true
+  },
+  {
+    "id": "APP_PMMVY_OPEN_PORTALS",
+    "name": "PMMVY Open Portals",
+    "ministry": "Ministry of Women and Child Development",
+    "url": "https://pmmvy.wcd.gov.in/",
+    "delivery_mode": "open_application",
+    "fetch_mode": "static",
+    "container_selector": "body",
+    "item_selector": "a[href*='PageCitizenNotFound'], a[href*='/Account/Login']",
+    "link_selector": "a",
+    "application_url_selector": "a",
+    "keywords": [
+      "applicant login",
+      "login"
+    ],
+    "always_open": true,
+    "record_kind": "application_portal",
+    "remove_selectors": [
+      "script",
+      "style",
+      "nav",
+      "footer"
+    ],
+    "min_text_length": 4,
+    "is_active": true
+  }
+]

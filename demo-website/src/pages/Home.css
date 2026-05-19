@@ -1,0 +1,72 @@
+.home-page { min-height: 100vh; padding: 80px 24px 60px; max-width: 1100px; margin: 0 auto; }
+
+/* Hero */
+.hero { text-align: center; padding: 80px 0 60px; position: relative; }
+.hero-glow {
+  position: absolute; top: 0; left: 50%; transform: translateX(-50%);
+  width: 600px; height: 400px;
+  background: radial-gradient(ellipse, rgba(99,102,241,0.12) 0%, transparent 70%);
+  pointer-events: none;
+}
+.hero-badge {
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 6px 16px; border-radius: 99px; margin-bottom: 28px;
+  background: rgba(59,130,246,0.1); border: 1px solid rgba(59,130,246,0.25);
+  font-size: 12px; font-weight: 600; color: var(--blue2); letter-spacing: 0.3px;
+}
+.pulse-dot {
+  width: 7px; height: 7px; border-radius: 50%; background: var(--green);
+  animation: pulse 2s infinite; flex-shrink: 0;
+}
+@keyframes pulse { 0%,100%{opacity:1;transform:scale(1);} 50%{opacity:0.5;transform:scale(1.4);} }
+.hero-title { font-size: clamp(32px,5vw,56px); font-weight: 900; line-height: 1.1; margin-bottom: 20px; letter-spacing: -1px; }
+.hero-sub { font-size: 17px; color: var(--text2); max-width: 580px; margin: 0 auto 36px; line-height: 1.65; }
+.hero-actions { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; margin-bottom: 40px; }
+.hero-stats { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+.hero-stats .stat-pill span { font-weight: 700; font-size: 15px; }
+
+/* Section */
+.section { margin-bottom: 72px; }
+
+/* Ministry grid */
+.ministry-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 14px; }
+.ministry-card {
+  display: flex; align-items: center; gap: 12px; padding: 16px 18px;
+  border-color: rgba(255,255,255,0.07); position: relative; overflow: hidden;
+  cursor: default;
+}
+.ministry-card::before {
+  content: ''; position: absolute; top: 0; left: 0; right: 0; height: 2px;
+  background: var(--accent); opacity: 0.6;
+}
+.ministry-card:hover::before { opacity: 1; }
+.ministry-emoji { font-size: 24px; flex-shrink: 0; }
+.ministry-name { font-size: 13px; font-weight: 600; color: var(--text); margin-bottom: 2px; }
+.ministry-count { font-size: 11px; color: var(--text3); }
+.ministry-dot {
+  width: 6px; height: 6px; border-radius: 50%; background: var(--green);
+  margin-left: auto; flex-shrink: 0; box-shadow: 0 0 6px var(--green);
+}
+
+/* Features grid */
+.features-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 18px; }
+.feature-card { padding: 24px; }
+.feature-icon {
+  width: 44px; height: 44px; border-radius: 10px;
+  display: flex; align-items: center; justify-content: center; margin-bottom: 16px;
+}
+.feature-title { font-size: 15px; font-weight: 700; margin-bottom: 8px; }
+.feature-desc { font-size: 13px; color: var(--text2); line-height: 1.6; }
+
+/* CTA */
+.cta-section { padding: 40px 48px; margin-top: 16px; }
+.cta-inner { display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap; }
+.cta-title { font-size: 22px; font-weight: 800; margin-bottom: 6px; }
+.cta-sub { font-size: 14px; color: var(--text2); }
+
+@media(max-width:768px){
+  .home-page{padding:70px 16px 40px;}
+  .hero{padding:40px 0 40px;}
+  .cta-section{padding:28px 24px;}
+  .cta-inner{flex-direction:column;text-align:center;}
+}

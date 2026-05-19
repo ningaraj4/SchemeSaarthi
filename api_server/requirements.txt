@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+sqlalchemy
+pydantic
+pydantic-settings
+python-multipart
+passlib[bcrypt]
+pyjwt
+chromadb
+google-generativeai
+google-auth
+groq
+pypdf
+python-dotenv
+requests

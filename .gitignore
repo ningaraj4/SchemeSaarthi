@@ -1,0 +1,18 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.env
+api_server/.env
+demo-website/.env.local
+
+# Databases
+*.sqlite
+*.db
+chroma_db/
+yojana.db
+
+# Node.js
+node_modules/
+.next/
+dist/
+build/

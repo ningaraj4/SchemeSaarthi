@@ -1,0 +1,208 @@
+{
+  "matched_at": "2026-04-26T19:10:52+00:00",
+  "profile": {
+    "state": "Karnataka",
+    "gender": "female",
+    "age": 18,
+    "caste": "OBC",
+    "annual_income": 200000,
+    "education": "12th",
+    "occupation": "student"
+  },
+  "match_count": 10,
+  "open_count": 1,
+  "matches": [
+    {
+      "scheme_id": "nsp-post-matric-minority",
+      "scheme_name": "Post-Matric Scholarship for Minority Students",
+      "ministry": "Ministry of Social Justice and Empowerment",
+      "current_status": "open",
+      "current_application_url": "https://scholarships.gov.in/ApplicationForm/",
+      "benefits": "Maintenance allowance up to Rs.1200/month + full course fee reimbursement for minority students in post-matric courses.",
+      "documents_required": [
+        "Aadhaar Card",
+        "Minority community certificate",
+        "Income certificate",
+        "Previous marks card",
+        "Bank passbook"
+      ],
+      "eligibility_match_reasons": [
+        "State: Karnataka",
+        "Gender: any",
+        "Income within limit: ≤₹200,000",
+        "Education: 12th"
+      ],
+      "last_status_event": null
+    },
+    {
+      "scheme_id": "mgnregs-job-card",
+      "scheme_name": "Mahatma Gandhi National Rural Employment Guarantee Scheme",
+      "ministry": "Ministry of Rural Development",
+      "current_status": "unknown",
+      "current_application_url": "https://nregaplus.nic.in/",
+      "benefits": "100 days of guaranteed wage employment per financial year to rural households at notified wage rates.",
+      "documents_required": [
+        "Aadhaar Card",
+        "Bank passbook",
+        "Residence proof (rural area)"
+      ],
+      "eligibility_match_reasons": [
+        "State: Karnataka",
+        "Gender: any",
+        "Age range: 18-∞",
+        "Caste: OBC"
+      ],
+      "last_status_event": null
+    },
+    {
+      "scheme_id": "pmay-gramin",
+      "scheme_name": "Pradhan Mantri Awaas Yojana - Gramin",
+      "ministry": "Ministry of Rural Development",
+      "current_status": "unknown",
+      "current_application_url": "https://pmayg.nic.in/",
+      "benefits": "Rs.1.20 lakh (plain areas) or Rs.1.30 lakh (hilly/difficult areas) for house construction. Additional Rs.12,000 for sanitation via SBM-G.",
+      "documents_required": [
+        "Aadhaar Card",
+        "Bank passbook",
+        "SECC-2011 listing proof",
+        "BPL certificate"
+      ],
+      "eligibility_match_reasons": [
+        "State: Karnataka",
+        "Gender: any",
+        "Caste: OBC"
+      ],
+      "last_status_event": null
+    },
+    {
+      "scheme_id": "ddu-gky-skill",
+      "scheme_name": "Deen Dayal Upadhyaya Grameen Kaushalya Yojana",
+      "ministry": "Ministry of Rural Development",
+      "current_status": "unknown",
+      "current_application_url": "https://ddugky.gov.in/",
+      "benefits": "Free skill training with placement assistance. Post-placement support for 3 months.",
+      "documents_required": [
+        "Aadhaar Card",
+        "Age proof",
+        "Education certificate",
+        "BPL/income certificate"
+      ],
+      "eligibility_match_reasons": [
+        "State: Karnataka",
+        "Gender: any",
+        "Age range: 15-35",
+        "Caste: OBC"
+      ],
+      "last_status_event": null
+    },
+    {
+      "scheme_id": "beti-bachao-beti-padhao",
+      "scheme_name": "Beti Bachao Beti Padhao",
+      "ministry": "Ministry of Women and Child Development",
+      "current_status": "unknown",
+      "current_application_url": "https://wcd.nic.in/bbbp-schemes",
+      "benefits": "Scholarships and incentives for girl child education. Sukanya Samriddhi Account interest benefits.",
+      "documents_required": [
+        "Birth certificate of girl child",
+        "Aadhaar Card",
+        "Bank passbook"
+      ],
+      "eligibility_match_reasons": [
+        "State: Karnataka",
+        "Gender: female",
+        "Caste: OBC"
+      ],
+      "last_status_event": null
+    },
+    {
+      "scheme_id": "mission-shakti-sambal",
+      "scheme_name": "Mission Shakti - SAMBAL",
+      "ministry": "Ministry of Women and Child Development",
+      "current_status": "unknown",
+      "current_application_url": "https://wcd.nic.in/schemes/mission-shakti",
+      "benefits": "Integrated support services for women in distress including shelter, legal aid, medical aid, psychosocial counselling.",
+      "documents_required": [
+        "Any ID proof"
+      ],
+      "eligibility_match_reasons": [
+        "State: Karnataka",
+        "Gender: female",
+        "Caste: OBC"
+      ],
+      "last_status_event": null
+    },
+    {
+      "scheme_id": "pmjay-ayushman-bharat",
+      "scheme_name": "Pradhan Mantri Jan Arogya Yojana",
+      "ministry": "Ministry of Health and Family Welfare",
+      "current_status": "unknown",
+      "current_application_url": "https://beneficiary.nha.gov.in/",
+      "benefits": "Health cover of Rs.5 lakh per family per year for secondary and tertiary hospitalization at empanelled hospitals.",
+      "documents_required": [
+        "Aadhaar Card",
+        "PMJAY e-card or ration card",
+        "Mobile number"
+      ],
+      "eligibility_match_reasons": [
+        "State: Karnataka",
+        "Gender: any",
+        "Caste: OBC"
+      ],
+      "last_status_event": null
+    },
+    {
+      "scheme_id": "jan-aushadhi-scheme",
+      "scheme_name": "Pradhan Mantri Bhartiya Janaushadhi Pariyojana",
+      "ministry": "Ministry of Health and Family Welfare",
+      "current_status": "unknown",
+      "current_application_url": "https://janaushadhi.gov.in/",
+      "benefits": "Quality generic medicines at 50-90% cheaper than market price through 14,000+ Jan Aushadhi Kendras.",
+      "documents_required": [
+        "Doctor prescription"
+      ],
+      "eligibility_match_reasons": [
+        "State: Karnataka",
+        "Gender: any",
+        "Caste: OBC"
+      ],
+      "last_status_event": null
+    },
+    {
+      "scheme_id": "jssk-maternal-child",
+      "scheme_name": "Janani Shishu Suraksha Karyakram",
+      "ministry": "Ministry of Health and Family Welfare",
+      "current_status": "unknown",
+      "current_application_url": "https://nhm.gov.in/",
+      "benefits": "Free delivery including caesarean, free treatment for sick newborn, free drugs, free diagnostics, free blood, free transport, free diet.",
+      "documents_required": [
+        "Any ID proof",
+        "MCP card if available"
+      ],
+      "eligibility_match_reasons": [
+        "State: Karnataka",
+        "Gender: female",
+        "Caste: OBC"
+      ],
+      "last_status_event": null
+    },
+    {
+      "scheme_id": "pm-national-dialysis-programme",
+      "scheme_name": "Pradhan Mantri National Dialysis Programme",
+      "ministry": "Ministry of Health and Family Welfare",
+      "current_status": "unknown",
+      "current_application_url": "https://nhm.gov.in/",
+      "benefits": "Free dialysis services to patients of Chronic Kidney Disease at government hospitals under PPP mode.",
+      "documents_required": [
+        "Aadhaar Card",
+        "Medical prescription/referral",
+        "BPL certificate or income proof"
+      ],
+      "eligibility_match_reasons": [
+        "State: Karnataka",
+        "Gender: any",
+        "Caste: OBC"
+      ],
+      "last_status_event": null
+    }
+  ]
+}
